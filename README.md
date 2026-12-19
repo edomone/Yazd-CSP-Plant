@@ -117,7 +117,7 @@ Written to the working directory:
 
 ## Authors
 
-Group project by Isacco Locatelli, Edoardo Moneta, Valentina Rampa and ... — Politecnico di Milano, A.Y. 2025–2026.
+Group project by Isacco Locatelli, Edoardo Moneta, Valentina Rampa and Amir Reza Kayvan — Politecnico di Milano, A.Y. 2025–2026.
 
 ## References
 
