@@ -1,0 +1,29 @@
+Parameter,Value
+Solar Field Area (km²),0.996
+Number of Heliostats,"12,294"
+Solar Multiple,2.0
+TES Size (hours),12
+TES Size (MWh),1708
+Power Block (MW),113.1
+AEP (GWh),425.3
+AEP (MWh),425342
+Capacity Factor (%),42.9
+Operating Hours (h/yr),4086
+η_optical (%),69.22
+η_thermal (%),86.00
+η_piping (%),98.55
+η_PB annual (%),41.86
+η_aux (%),94.60
+η_ste design (%),11.95
+η_ste annual (%),20.83
+Mean η_boiler (%),92.43
+Mean η_is_HP (%),86.38
+Mean η_is_LP (%),88.25
+Mean η_regen (%),92.35
+Mean T_cond (°C),42.8
+CAPEX (M$),421.9
+OPEX y1 (k$/yr),5216
+OPEX y25 (k$/yr),9435
+DECEX (M$),12.66
+NPV (M$),131.8
+LCOE ($/MWh),88.32
