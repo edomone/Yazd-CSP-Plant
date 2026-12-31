@@ -6,7 +6,7 @@
 
 Hourly annual simulation and NPV-based economic optimisation of a **molten-salt solar tower (CSP) plant** with two-tank thermal storage and an air cooled steam Rankine cycle, sited near Yazd, Iran.
 
-Project developped for the course **Solar and Biomass Power Generation** (Prof. G. Manzolini, Politecnico di Milano, A.Y. 2025–2026) as part of a due-diligence assessment of a CSP plant. The full study is available in [`docs/Yazd_CSP_Plant_report_Moneta.pdf`](docs/Yazd_CSP_Plant_report_Moneta.pdf).
+Project developped for the course **Solar and Biomass Power Generation** (Prof. G. Manzolini, Politecnico di Milano, A.Y. 2025–2026) as part of a due-diligence assessment of a CSP plant. The full study is available in [`Yazd_CSP_Plant_report_Moneta.pdf`](Yazd_CSP_Plant_report_Moneta.pdf).
 
 ![Plant layout](figures/plant_schematic.png)
 
