@@ -4,9 +4,9 @@
 ![Model](https://img.shields.io/badge/model-8760%20h%20hourly-F2A900)
 ![Course](https://img.shields.io/badge/PoliMi-Solar%20%26%20Biomass%20Power%20Generation-1B3A57)
 
-Hourly annual simulation and NPV-based optimisation of a **molten-salt solar tower (CSP) plant** with two-tank thermal storage and a dry-cooled steam Rankine cycle, sited near Yazd, Iran.
+Hourly annual simulation and NPV-based economic optimisation of a **molten-salt solar tower (CSP) plant** with two-tank thermal storage and an air cooled steam Rankine cycle, sited near Yazd, Iran.
 
-Developed for the course **Solar and Biomass Power Generation** (Prof. G. Manzolini, Politecnico di Milano, A.Y. 2025–2026) as part of a due-diligence assessment of a CSP project. The full study is in [`docs/Yazd_CSP_Plant_report.pdf`](docs/Yazd_CSP_Plant_report.pdf).
+Project developped for the course **Solar and Biomass Power Generation** (Prof. G. Manzolini, Politecnico di Milano, A.Y. 2025–2026) as part of a due-diligence assessment of a CSP plant. The full study is available in [`docs/Yazd_CSP_Plant_report.pdf`](docs/Yazd_CSP_Plant_report.pdf).
 
 ![Plant layout](figures/plant_schematic.png)
 
@@ -14,7 +14,7 @@ Developed for the course **Solar and Biomass Power Generation** (Prof. G. Manzol
 
 ## Key results
 
-Results of `csp_plant_sim.py` with the hourly typical-year weather file for Yazd (DNI = 2,050 kWh/m²/yr):
+Results of `plant_sim.py` with the hourly typical-year weather file for Yazd (DNI = 2,050 kWh/m²/yr):
 
 | Metric | Value |
 |---|---|
@@ -29,9 +29,7 @@ Results of `csp_plant_sim.py` with the hourly typical-year weather file for Yazd
 | Best NPV in the full SM × TES grid | SM = 2.2, TES = 12 h → 136.9 M$ |
 | Min-LCOE design in the full grid | SM = 2.4, TES = 12 h → 85.85 $/MWh |
 
-> The project report presents the results of an earlier run of the model (TES 11 h, AEP 418.4 GWh, NPV 111.9 M$, LCOE 90.57 $/MWh). The main conclusions are unchanged: optimal SM = 2.0, LCOE around 90 $/MWh, positive NPV with a 110 $/MWh feed-in tariff.
-
-The report also covers a sensitivity analysis (FIT, OPEX, inflation) and a qualitative comparison with sCO₂ cycles, open-air Brayton cycles and desalination (RO / MED) as alternative uses of the plant.
+> The report also covers a sensitivity analysis (FIT, OPEX, inflation) and a qualitative comparison with sCO₂ cycles, open-air Brayton cycles and desalination (RO / MED) as alternative uses of the plant.
 
 ---
 
